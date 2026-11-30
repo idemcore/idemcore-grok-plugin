@@ -1,0 +1,14 @@
+{
+  "name": "idemcore",
+  "version": "0.1.0",
+  "description": "Idemcore for Grok Build: chat with open models on Idemcore and get a signed receipt for every answer, then verify receipts and audit bundles locally. Uses the open-source Idemcore MCP server (@idemcore/mcp). Verifying needs no account; chat needs an Idemcore API key in IDEMCORE_API_KEY.",
+  "author": {
+    "name": "Idemcore",
+    "email": "don.wick@idemcore.net",
+    "url": "https://idemcore.net"
+  },
+  "homepage": "https://idemcore.net/integrations/mcp",
+  "repository": "https://github.com/idemcore/idemcore-grok-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["idemcore", "idemcore receipt", "idemcore verify", "idemcore mcp"]
+}

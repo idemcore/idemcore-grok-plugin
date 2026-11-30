@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "idemcore": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@idemcore/mcp@0.1.5"],
+      "env": {
+        "IDEMCORE_API_KEY": "${IDEMCORE_API_KEY:-}"
+      }
+    }
+  }
+}
