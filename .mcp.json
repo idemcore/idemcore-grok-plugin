@@ -3,9 +3,10 @@
     "idemcore": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@idemcore/mcp@0.1.5"],
+      "args": ["-y", "@idemcore/mcp@0.1.6"],
       "env": {
-        "IDEMCORE_API_KEY": "${IDEMCORE_API_KEY:-}"
+        "IDEMCORE_API_KEY": "${IDEMCORE_API_KEY:-}",
+        "IDEMCORE_AUDIT_DIR": "${IDEMCORE_AUDIT_DIR:-}"
       }
     }
   }

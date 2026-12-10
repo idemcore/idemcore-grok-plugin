@@ -20,8 +20,8 @@ It has no hooks, no commands, no agents and no shell-execution tools.
 | `idemcore_chat` | yes | `api.idemcore.net` | OpenAI-compatible chat; returns the answer, its signed receipt and a local signature check. |
 | `idemcore_get_receipt` | yes | `api.idemcore.net` | Fetches a stored receipt (optionally with its token log) and verifies it. |
 | `idemcore_export_audit` | yes | `api.idemcore.net` | Exports receipts and audit events for a time range, saves the bundle under `./idemcore-exports`, and checks it. |
-| `idemcore_verify_receipt` | no | none (uses cached public keys) | Verifies a receipt locally: signature (L1), optional token-log chain (L2), optional prompt/answer disclosure checks. |
-| `idemcore_verify_audit` | no | none | Verifies a saved audit bundle locally. |
+| `idemcore_verify_receipt` | no | none (uses cached public keys) | Verifies a receipt locally: signature (L1), optional token-log chain (L2, `log_text` or a `log_path` file name relative to `IDEMCORE_AUDIT_DIR`), optional prompt/answer disclosure checks. |
+| `idemcore_verify_audit` | no | none | Verifies a saved audit bundle locally (`path`: a file name relative to `IDEMCORE_AUDIT_DIR`). |
 | `idemcore_trusted_keys` | no | `api.idemcore.net/v1/keys` (public keys) | Lists the public signing keys the server trusts. |
 
 ## Install
@@ -37,6 +37,7 @@ Requires Node.js 20 or newer (for `npx`).
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `IDEMCORE_API_KEY` | only for chat, get and export | Your Idemcore API key, created in the [Idemcore console](https://console.idemcore.net). |
+| `IDEMCORE_AUDIT_DIR` | no | The directory the verify tools read audit bundles and token logs from (default: `./idemcore-exports`, where `idemcore_export_audit` saves bundles). Pass file names relative to it. |
 
 Set it in the environment before starting Grok Build:
 
@@ -54,7 +55,7 @@ output. Without a key, the verify tools still work.
 
 - `https://api.idemcore.net`: chat, receipt fetch, audit export (with your
   key), and the public signing keys at `/v1/keys`.
-- `https://registry.npmjs.org`: `npx` downloads `@idemcore/mcp@0.1.5` the first
+- `https://registry.npmjs.org`: `npx` downloads `@idemcore/mcp@0.1.6` the first
   time the server starts.
 
 No other endpoints are called and the plugin sends no telemetry.
