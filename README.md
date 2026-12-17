@@ -81,4 +81,4 @@ No other endpoints are called and the plugin sends no telemetry.
 
 ## License
 
-Apache-2.0. Copyright 2026 Don Wick. Contact: don.wick@idemcore.net
+Apache-2.0. Copyright 2026 Don Wick. Contact: dev@idemcore.net
