@@ -7,7 +7,7 @@ This plugin bundles:
 
 | Component | What it adds |
 | --- | --- |
-| MCP server `idemcore` (`.mcp.json`) | The open-source Idemcore MCP server, [`@idemcore/mcp`](https://www.npmjs.com/package/@idemcore/mcp) (source: [idemcore/idemcore-mcp](https://github.com/idemcore/idemcore-mcp)), run locally over stdio with `npx`, pinned to version 0.1.5. |
+| MCP server `idemcore` (`.mcp.json`) | The open-source Idemcore MCP server, [`@idemcore/mcp`](https://www.npmjs.com/package/@idemcore/mcp) (source: [idemcore/idemcore-mcp](https://github.com/idemcore/idemcore-mcp)), run locally over stdio with `npx`, pinned to version 0.1.8. |
 | Skill `idemcore-verifiable-chat` | How to ask a model on Idemcore and keep the receipt. |
 | Skill `idemcore-verify-receipt` | How to verify a receipt or an audit bundle and report the verdict. |
 
@@ -55,7 +55,7 @@ output. Without a key, the verify tools still work.
 
 - `https://api.idemcore.net`: chat, receipt fetch, audit export (with your
   key), and the public signing keys at `/v1/keys`.
-- `https://registry.npmjs.org`: `npx` downloads `@idemcore/mcp@0.1.6` the first
+- `https://registry.npmjs.org`: `npx` downloads `@idemcore/mcp@0.1.8` the first
   time the server starts.
 
 No other endpoints are called and the plugin sends no telemetry.
