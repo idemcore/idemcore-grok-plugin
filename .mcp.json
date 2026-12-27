@@ -3,7 +3,7 @@
     "idemcore": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@idemcore/mcp@0.1.6"],
+      "args": ["-y", "@idemcore/mcp@0.1.8"],
       "env": {
         "IDEMCORE_API_KEY": "${IDEMCORE_API_KEY:-}",
         "IDEMCORE_AUDIT_DIR": "${IDEMCORE_AUDIT_DIR:-}"
